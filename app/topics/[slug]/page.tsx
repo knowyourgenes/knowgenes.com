@@ -9,7 +9,7 @@ import {
   getHomepage,
 } from "../../../sanity/fetch";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export async function generateStaticParams() {
   const categories = await getCategories();

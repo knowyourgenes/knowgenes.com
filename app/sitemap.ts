@@ -3,7 +3,7 @@ import { getCategories, getFaqSlugs } from "../sanity/fetch";
 
 const BASE = "https://knowgenes.com";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [slugs, categories] = await Promise.all([getFaqSlugs(), getCategories()]);
