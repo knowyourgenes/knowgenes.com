@@ -44,7 +44,7 @@ export default async function QuestionPage(props: PageProps<"/questions/[slug]">
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }}
       />
       <QuestionView item={item} homepage={homepage} />
     </>
