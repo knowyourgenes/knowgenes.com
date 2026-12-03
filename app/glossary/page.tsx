@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import GlossaryView from "../../components/GlossaryView";
 import { getGlossary, getHomepage } from "../../sanity/fetch";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Glossary of key genetics terms",

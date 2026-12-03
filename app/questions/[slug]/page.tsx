@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import QuestionView from "../../../components/QuestionView";
 import { getFaqBySlug, getFaqSlugs, getHomepage } from "../../../sanity/fetch";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export async function generateStaticParams() {
   const slugs = await getFaqSlugs();

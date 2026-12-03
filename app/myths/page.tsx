@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import MythsView from "../../components/MythsView";
 import { getHomepage, getMyths } from "../../sanity/fetch";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Truth or trash: common gene myths",
